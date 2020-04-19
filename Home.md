@@ -9,7 +9,7 @@ NoHarmonyLoader is a C# class extending from Taleworld's `MBSubModuleBase` with 
 
 ## Getting Started
 * How to use NoHarmony in your project
-* Config variables list
+* [Config variables list](https://github.com/Salminar/NoHarmony/wiki/Config-variables-list)
 * Public methods details and how to use
 * ExampleSubModule
 
