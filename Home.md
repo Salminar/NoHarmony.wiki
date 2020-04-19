@@ -8,7 +8,7 @@ NoHarmonyLoader is a C# class extending from Taleworld's `MBSubModuleBase` with 
 3. Maximize compatibility and code maintainability. Not using Harmony avoid locking module's method access or inheritance, while at the same time having most of the `MBSubModuleBase` code stored into a dedicated DLL makes updates simple when taleworld update their code. You simply have to update NoHarmony dll.
 
 ## Getting Started
-* How to use no Harmony in your project
+* How to use NoHarmony in your project
 * Config variables list
 * Public methods details and how to use
 * ExampleSubModule
