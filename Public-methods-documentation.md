@@ -1,4 +1,4 @@
-# NoHarmony Model and Behavior management methods
+## NoHarmony Model and Behavior management methods
 
 Those variables should be used in the `NoHarmonyLoad()` to be effective, putting them anywhere else might bring unwanted behaviors.
 
