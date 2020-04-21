@@ -1,5 +1,3 @@
-# NoHarmony Home
-
 ## Introduction to NoHarmony
 NoHarmony is a project to allow a easier way to Mount & Blade II : Bannerlord without having to use Harmony, or at least as little as possible.
 NoHarmonyLoader is a C# class extending from Taleworld's `MBSubModuleBase` with three main goals : 
@@ -10,7 +8,7 @@ NoHarmonyLoader is a C# class extending from Taleworld's `MBSubModuleBase` with 
 ## Getting Started
 * How to use NoHarmony in your project
 * [Config variables list](https://github.com/Salminar/NoHarmony/wiki/Config-variables-list)
-* Public methods details and how to use
+* [Public methods details](https://github.com/Salminar/NoHarmony/wiki/Public-methods-documentation)
 * ExampleSubModule
 
 ## More in depth
