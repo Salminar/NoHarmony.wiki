@@ -10,3 +10,10 @@ Now you should grab the latest NoHarmonyLoader.dll release on the github reposit
 ### Making your SubModule
 Now you must create your submodule file that will load your code in the game, you can give it whatever name you want as C# do not care about .cs names. Once it done, you must add the "using NoHarmony;" at the very top of the file to allow access to NoHarmony namespace and then create a class that extends NoHarmonyLoader.
 ![Tuto screenshot](https://raw.githubusercontent.com/wiki/Salminar/NoHarmony/images/TutoExtend.jpg)
+
+Now you will see your class name is underlined with red, it's because the two abstract methods required for NoHarmony to work aren't implemented yet. You can add them to your class manually or using VS Alt+Enter to generate them automatically.
+`public override void NoHarmonyInit(){}`
+`public override void NoHarmonyLoad(){}`
+
+### Setting up tasks
+
