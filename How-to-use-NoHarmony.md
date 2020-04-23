@@ -16,3 +16,11 @@ Now you will see your class name is underlined with red, it's because the two ab
 
 ### Setting up tasks
 
+Now to make NoHarmony work we will have to fill the two newly created methods and assign tasks that needs to be done.
+`NoHarmonyInit()` let's you redefine all the variables used by NoHarmony, or add your own while `NoHarmonyLoad()` requires the use of the dedicaded NoHarmony methods listed in the public methods page of this wiki.
+![Tuto screenshot2](https://raw.githubusercontent.com/wiki/Salminar/NoHarmony/images/TutoTasks.png)
+In the example we first change the value of LogFile and LogDateFormat that are used for the logging feature  and then we add four tasks to the NoHarmonyLoad(), the three first replace default models of the game with new ones, while the fourth add a new behavior to the game.
+
+That's it, nothing more is required, to have it work, but you can do much more. Do not forget thought if you want to rewrite `OnSubModuleLoad()`, `OnGameStart()` or `OnGameInitializationFinished()` methods you MUST call the base methods if you do not want to break the loader.
+
+Happy modding!
