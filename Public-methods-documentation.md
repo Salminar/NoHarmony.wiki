@@ -3,7 +3,7 @@
 Those variables should be used in the `NoHarmonyLoad()` to be effective, putting them anywhere else might bring unwanted behaviors.
 
 
-* `AddModel<ModelToAdd>()` : this method set's a task that will add a new behavior of the type `ModelToAdd` to the game. If a model of the same time is already present, it will skip the task and add a warning to the logfile.
+* `AddModel<ModelToAdd>()` : this method sets a task that will add a new behavior of the type `ModelToAdd` to the game. If a model of the same time is already present, it will skip the task and add a warning to the logfile.
 
 
 * `RemoveModel<ModelToRemove>()` : this method removes all the occurrences of `ModelToRemove` that are already loaded into the model list. Note that if a model that must be removed is added after NoHarmony in the load order, this task can't remove it.
@@ -18,7 +18,7 @@ Those variables should be used in the `NoHarmonyLoad()` to be effective, putting
 > `RemoveAndAdd` work like a `RemoveModel` task followed by an `AddModel` task, removing all the instances of `ModelToRemove` before adding a single `ModelToAdd`. If no ModelToRemove had been found of if a ModelToAdd was already in the game, you will be notified in the logfile.
 
 
-* `AddBehavior<BehaviorToAdd>()` : .
+* `AddBehavior<BehaviorToAdd>()` : this method sets a task that will add a new behavior of the type `BehaviorToAdd` to the game and sets the listeners for it to work. If a behavior of the same time is already present, it will skip the task and add a warning to the logfile.
 
 
 * `ReplaceBehavior<BehaviorToAdd,BehaviorToRemove>(TaskMode)` : .
